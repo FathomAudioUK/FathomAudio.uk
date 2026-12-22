@@ -190,6 +190,7 @@ body:has(.instagram-section) {
 
 main:has(.instagram-section) {
     width: 90%;
+    font-family: Arial Bold, sans-serif;
     max-width: 900px;
     margin: 140px auto 80px;
     text-align: center;
@@ -197,7 +198,7 @@ main:has(.instagram-section) {
 
 .instagram-section {
     text-align: center;
-    margin-top: 40px;
+    margin-top: 20px;
     width: 100%;
 }
 
