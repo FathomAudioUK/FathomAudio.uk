@@ -153,3 +153,69 @@ body:has(.events-page) {
     height: auto;
     margin: 0 auto 30px;
 }
+
+/* EVENTS PAGE LAYOUT */
+
+.events-page {
+    width: 90%;
+    max-width: 900px;
+    margin: 140px auto 80px;
+}
+
+/* UPCOMING EVENTS HEADING */
+
+.events-page h1 {
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 25px;
+}
+
+/* INDIVIDUAL EVENTS */
+
+.event {
+    width: 100%;
+    max-width: 550px;
+    margin: 0 auto 60px;
+}
+
+/* EVENT TITLE AND DATE */
+
+.event-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+
+    width: 100%;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+
+    margin-bottom: 12px;
+}
+
+.event-header span:last-child {
+    text-align: right;
+    white-space: nowrap;
+}
+
+/* EVENT POSTER */
+
+.event img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .event {
+        max-width: 90%;
+    }
+
+    .event-header {
+        font-size: 12px;
+    }
+}
