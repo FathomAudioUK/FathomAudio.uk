@@ -131,3 +131,15 @@ h1 {
         margin-bottom: 50px;
     }
 }
+
+/* FIX EVENTS PAGE POSITIONING */
+
+body:has(.events-page) {
+    justify-content: flex-start;
+}
+
+.events-page {
+    width: 90%;
+    max-width: 900px;
+    margin: 140px auto 80px;
+}
