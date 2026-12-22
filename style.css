@@ -143,3 +143,13 @@ body:has(.events-page) {
     max-width: 900px;
     margin: 140px auto 80px;
 }
+
+/* EVENTS PAGE LOGO */
+
+.events-logo {
+    display: block;
+    width: 40%;
+    max-width: 300px;
+    height: auto;
+    margin: 0 auto 30px;
+}
