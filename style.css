@@ -184,9 +184,21 @@ body:has(.events-page) {
    ABOUT PAGE - INSTAGRAM
    ========================================= */
 
+body:has(.instagram-section) {
+    justify-content: flex-start;
+}
+
+main:has(.instagram-section) {
+    width: 90%;
+    max-width: 900px;
+    margin: 140px auto 80px;
+    text-align: center;
+}
+
 .instagram-section {
     text-align: center;
     margin-top: 40px;
+    width: 100%;
 }
 
 .instagram-section h2 {
