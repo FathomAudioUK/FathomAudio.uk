@@ -1,4 +1,4 @@
-/* FATHOM AUDIO - GLOBAL STYLING */
+/* GENERAL PAGE */
 
 body {
     margin: 0;
@@ -8,15 +8,6 @@ body {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    font-family: Arial, sans-serif;
-    color: white;
-}
-
-video {
-    width: 60%;
-    max-width: 500px;
-    height: auto;
-    display: block;
 }
 
 /* NAVIGATION */
@@ -29,3 +20,59 @@ nav {
 
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+nav a:nth-child(1) {
+    text-align: left;
+}
+
+nav a:nth-child(2) {
+    text-align: center;
+}
+
+nav a:nth-child(3) {
+    text-align: right;
+}
+
+/* LOGO - ORIGINAL SETTINGS */
+
+video {
+    width: 80%;
+    max-width: 800px;
+    height: auto;
+    display: block;
+}
+
+/* CHRISTMAS MESSAGE - ORIGINAL SETTINGS */
+
+h1 {
+    color: white;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 24px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    nav {
+        top: 25px;
+        left: 20px;
+        right: 20px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+}
