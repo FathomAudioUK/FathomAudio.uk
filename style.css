@@ -1,4 +1,6 @@
-/* GENERAL PAGE */
+/* =========================================
+   FATHOM AUDIO - GLOBAL STYLING
+   ========================================= */
 
 body {
     margin: 0;
@@ -8,24 +10,26 @@ body {
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    font-family: Arial, sans-serif;
+    color: white;
 }
 
-/* NAVIGATION */
+/* =========================================
+   NAVIGATION
+   ========================================= */
 
 nav {
     position: absolute;
     top: 40px;
     left: 40px;
     right: 40px;
-
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: repeat(3, 1fr);
     align-items: center;
 }
 
 nav a {
     color: white;
-    font-family: Arial, sans-serif;
     font-weight: bold;
     font-size: 18px;
     text-decoration: none;
@@ -43,7 +47,9 @@ nav a:nth-child(3) {
     text-align: right;
 }
 
-/* LOGO - ORIGINAL SETTINGS */
+/* =========================================
+   HOMEPAGE - SPINNING LOGO
+   ========================================= */
 
 video {
     width: 80%;
@@ -52,87 +58,21 @@ video {
     display: block;
 }
 
-/* CHRISTMAS MESSAGE */
+/* =========================================
+   HEADINGS
+   ========================================= */
 
 h1 {
     color: white;
-    font-family: Arial, sans-serif;
     font-weight: bold;
     font-size: 24px;
     text-align: center;
     margin-top: 20px;
 }
 
-/* -----------------------------------------------EVENTS PAGE */
-
-.events-page {
-    width: 90%;
-    max-width: 900px;
-    margin: 140px auto 80px;
-}
-
-.events-page h1 {
-    text-align: center;
-    margin-bottom: 60px;
-}
-
-.event {
-    margin-bottom: 80px;
-}
-
-.event-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 20px;
-
-    font-family: Arial, sans-serif;
-    font-weight: bold;
-    font-size: 18px;
-
-    margin-bottom: 15px;
-}
-
-.event-header span:last-child {
-    white-space: nowrap;
-    text-align: right;
-}
-
-.event a {
-    display: block;
-}
-
-.event img {
-    display: block;
-    width: 100%;
-    height: auto;
-    transition: opacity 0.2s ease;
-}
-
-.event a:hover img {
-    opacity: 0.8;
-}
-
-/* MOBILE */
-
-@media (max-width: 600px) {
-
-    .events-page {
-        width: 90%;
-        margin-top: 120px;
-    }
-
-    .event-header {
-        font-size: 14px;
-        gap: 10px;
-    }
-
-    .event {
-        margin-bottom: 50px;
-    }
-}
-
-/* FIX EVENTS PAGE POSITIONING */
+/* =========================================
+   EVENTS PAGE - LAYOUT
+   ========================================= */
 
 body:has(.events-page) {
     justify-content: flex-start;
@@ -141,81 +81,4 @@ body:has(.events-page) {
 .events-page {
     width: 90%;
     max-width: 900px;
-    margin: 140px auto 80px;
-}
-
-/* EVENTS PAGE LOGO */
-
-.events-logo {
-    display: block;
-    width: 40%;
-    max-width: 300px;
-    height: auto;
-    margin: 0 auto 30px;
-}
-
-/* EVENTS PAGE LAYOUT */
-
-.events-page {
-    width: 90%;
-    max-width: 900px;
-    margin: 140px auto 80px;
-}
-
-/* UPCOMING EVENTS HEADING */
-
-.events-page h1 {
-    text-align: center;
-    margin-top: 10px;
-    margin-bottom: 25px;
-}
-
-/* INDIVIDUAL EVENTS */
-
-.event {
-    width: 100%;
-    max-width: 550px;
-    margin: 0 auto 60px;
-}
-
-/* EVENT TITLE AND DATE */
-
-.event-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 15px;
-
-    width: 100%;
-    color: white;
-    font-family: Arial, sans-serif;
-    font-weight: bold;
-    font-size: 16px;
-
-    margin-bottom: 12px;
-}
-
-.event-header span:last-child {
-    text-align: right;
-    white-space: nowrap;
-}
-
-/* EVENT POSTER */
-
-.event img {
-    display: block;
-    width: 90%;
-    height: auto;
-}
-
-/* MOBILE */
-
-@media (max-width: 600px) {
-    .event {
-        max-width: 90%;
-    }
-
-    .event-header {
-        font-size: 12px;
-    }
-}
+    margin: 
