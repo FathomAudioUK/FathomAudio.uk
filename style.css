@@ -13,8 +13,8 @@ body {
 }
 
 video {
-    width: 80%;
-    max-width: 800px;
+    width: 60%;
+    max-width: 500px;
     height: auto;
     display: block;
 }
