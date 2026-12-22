@@ -52,7 +52,7 @@ video {
     display: block;
 }
 
-/* CHRISTMAS MESSAGE - ORIGINAL SETTINGS */
+/* CHRISTMAS MESSAGE */
 
 h1 {
     color: white;
@@ -63,16 +63,71 @@ h1 {
     margin-top: 20px;
 }
 
+/* EVENTS PAGE */
+
+.events-page {
+    width: 90%;
+    max-width: 900px;
+    margin: 140px auto 80px;
+}
+
+.events-page h1 {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.event {
+    margin-bottom: 80px;
+}
+
+.event-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 18px;
+
+    margin-bottom: 15px;
+}
+
+.event-header span:last-child {
+    white-space: nowrap;
+    text-align: right;
+}
+
+.event a {
+    display: block;
+}
+
+.event img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: opacity 0.2s ease;
+}
+
+.event a:hover img {
+    opacity: 0.8;
+}
+
 /* MOBILE */
 
 @media (max-width: 600px) {
-    nav {
-        top: 25px;
-        left: 20px;
-        right: 20px;
+
+    .events-page {
+        width: 90%;
+        margin-top: 120px;
     }
 
-    nav a {
+    .event-header {
         font-size: 14px;
+        gap: 10px;
+    }
+
+    .event {
+        margin-bottom: 50px;
     }
 }
