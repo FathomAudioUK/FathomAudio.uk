@@ -139,6 +139,7 @@ body:has(.events-page) {
     display: block;
     width: 90%;
     height: auto;
+    margin: 0 auto;
     transition: opacity 0.2s ease;
 }
 
