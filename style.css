@@ -86,7 +86,20 @@ body:has(.events-page) {
 
 .events-page h1 {
     margin-top: 10px;
-    margin-bottom: 25px;
+    margin-bottom: 5px;
+}
+
+/* =========================================
+   EVENTS PAGE - TICKET MESSAGE
+   ========================================= */
+
+.ticket-message {
+    text-align: center;
+    font-size: 12px;
+    color: #999;
+    margin-top: 0;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
 }
 
 /* =========================================
